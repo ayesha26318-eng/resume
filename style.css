@@ -1,0 +1,269 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e8edf5;
+    font-family: Arial, sans-serif;
+    padding: 30px 15px;
+    color: #253247;
+}
+
+.resume {
+    max-width: 950px;
+    min-height: 1150px;
+    margin: auto;
+    background: white;
+    display: grid;
+    grid-template-columns: 32% 68%;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.12);
+}
+
+/* LEFT SIDEBAR */
+
+.sidebar {
+    background: #172a45;
+    color: white;
+    padding: 35px 25px;
+}
+
+.profile {
+    width: 165px;
+    height: 165px;
+    margin: 0 auto 20px;
+    border: 5px solid #ffffff;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.sidebar-name {
+    text-align: center;
+    font-size: 19px;
+    letter-spacing: 1px;
+}
+
+.sidebar-role {
+    text-align: center;
+    color: #8bbcff;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.side-section {
+    margin-top: 35px;
+}
+
+.side-section h3 {
+    font-size: 14px;
+    letter-spacing: 1.5px;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #4c83c8;
+}
+
+.side-section p,
+.side-section li {
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.side-section ul {
+    padding-left: 18px;
+}
+
+.sidebar a {
+    color: #a8d1ff;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+/* RIGHT CONTENT */
+
+.main-content {
+    padding: 45px 35px;
+}
+
+.header {
+    margin-bottom: 30px;
+}
+
+.top-label {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.header h1 {
+    font-size: 35px;
+    color: #172a45;
+    letter-spacing: 1px;
+}
+
+.header h1 span {
+    color: #2563eb;
+}
+
+.header h2 {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #526174;
+    margin-top: 10px;
+}
+
+.header-line {
+    width: 75px;
+    height: 4px;
+    background: #2563eb;
+    margin-top: 18px;
+}
+
+/* CONTENT SECTIONS */
+
+.content-section {
+    margin-bottom: 27px;
+}
+
+.content-section h3 {
+    color: #172a45;
+    font-size: 15px;
+    letter-spacing: 1.5px;
+    padding-bottom: 9px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #dce6f2;
+}
+
+.content-section p {
+    color: #526174;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.item {
+    margin-bottom: 19px;
+}
+
+.item h4 {
+    font-size: 14px;
+    color: #172a45;
+    margin-bottom: 6px;
+}
+
+.sub-heading {
+    color: #2563eb !important;
+    font-weight: bold;
+}
+
+.technology {
+    margin-top: 7px;
+    color: #2563eb !important;
+    font-size: 11px !important;
+    font-weight: bold;
+}
+
+footer {
+    margin-top: 35px;
+    border-top: 1px solid #dce6f2;
+    padding-top: 15px;
+    text-align: center;
+}
+
+footer p {
+    font-size: 10px;
+    color: #526174;
+    letter-spacing: 1px;
+}
+
+/* DOWNLOAD BUTTON */
+
+.download-area {
+    text-align: center;
+    margin: 25px auto;
+}
+
+.download-area button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.download-area button:hover {
+    background: #172a45;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .resume {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        padding: 30px;
+    }
+
+    .main-content {
+        padding: 30px 22px;
+    }
+
+    .header h1 {
+        font-size: 27px;
+    }
+}
+
+/* PRINT / PDF */
+
+@page {
+    size: A4;
+    margin: 0;
+}
+
+@media print {
+
+    body {
+        padding: 0;
+        background: white;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .resume {
+        width: 210mm;
+        min-height: 297mm;
+        box-shadow: none;
+        margin: 0;
+    }
+
+    .download-area {
+        display: none;
+    }
+
+    .sidebar,
+    .main-content {
+        padding-top: 25px;
+    }
+}
